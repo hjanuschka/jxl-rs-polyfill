@@ -224,7 +224,7 @@
     const bg = style.backgroundImage;
     if (!bg || bg === 'none' || el.dataset.jxlBgProcessed) return;
 
-    const match = bg.match(/url\\(['"]?([^'"()]+\\.jxl[^'"()]*)['"]?\\)/i);
+    const match = bg.match(/url\(['"]?([^'"()]+\.jxl[^'"()]*)['"]?\)/i);
     if (!match) return;
 
     el.dataset.jxlBgProcessed = 'true';
